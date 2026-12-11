@@ -28,11 +28,7 @@ bukan `gradle` CLI langsung.
 ## Yang sengaja tidak ada di repo ini
 
 - `*.keystore` — kunci tanda tangan. Jangan pernah commit keystore.
-- Aset biner (logo PNG bank/e-wallet di `app/src/main/res` dan font TTF)
-  tidak ikut di commit ini karena batas upload API teks. Supaya proyek bisa
-  di-build utuh, tambahkan file-file itu dari komputer pengembang:
-  `app/src/main/res/drawable-*`, `app/src/main/res/mipmap-*`,
-  `app/src/main/res/font/`, dan `brand-assets/`.
+- APK release (`Keuangan.apk`) — diunduh dari halaman Releases, bukan dari repo.
 
 ## Dokumen
 
